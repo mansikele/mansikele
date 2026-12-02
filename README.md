@@ -31,7 +31,7 @@ B.Tech in Computer Engineering | 2026
 
 ### 📌 Featured Projects
 
-Coming soon! Explore my repositories to see my work and learning journey.
+Explore my repositories to see my work and learning journey.
 
 ### 🌱 Currently Exploring
 
